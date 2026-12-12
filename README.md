@@ -1,4 +1,8 @@
 # A-Radiological-Biological-Radiomics-Dictionary-for-Lung-Caancer-Dictionary-LC-1.0
+# Paper
+{**Jouzdani, A.F., Taeb, S., Maghsudi, M., Gorji, A., Rahmim, A. and Salmanpour, M.R., 2026. Towards interpretable AI in personalized medicine through a radiological-biological radiomics dictionary linking semantic Lung-RADS and imaging radiomics features. Journal of Biomedical Informatics, p.105047.**}
+
+
 📘 Overview
 
 Dictionary LC 1.0 is an open-source radiological–biological dictionary that connects Lung-RADS semantic descriptors with standardized radiomic features (RFs) extracted from CT scans. This framework provides clinicians, researchers, and AI practitioners with a clinically interpretable mapping between quantitative imaging biomarkers and radiologist-driven terminology.
